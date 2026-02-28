@@ -1,0 +1,6 @@
+output/
+patient_lab_plots/
+*.pyc
+*.db
+*.xlsx
+*.csv
